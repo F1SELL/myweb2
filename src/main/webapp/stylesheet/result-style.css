@@ -1,0 +1,95 @@
+
+#current-result-section {
+    background-color: #474B4F;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+.result-container {
+    background-color: #6B6E70;
+    border-radius: 5px;
+    padding: 15px;
+    margin-top: 10px;
+}
+
+#current-result-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+#current-result-table th {
+    background-color: #61892F;
+    color: white;
+    padding: 12px;
+    text-align: center;
+    font-size: 1.1em;
+}
+
+.param-name {
+    font-weight: bold;
+    color: #86C323;
+    padding: 10px;
+    width: 40%;
+    border-right: 1px solid #474B4F;
+}
+
+.param-value {
+    color: white;
+    padding: 10px;
+    text-align: center;
+}
+
+.hit {
+    color: #00FF7F;
+    font-weight: bold;
+}
+
+.miss {
+    color: #DC143C;
+    font-weight: bold;
+}
+
+#navigation-section {
+    text-align: center;
+    margin: 30px 0;
+}
+
+.navigation-container {
+    display: flex;
+    justify-content: center;
+}
+
+.nav-button {
+    display: inline-block;
+    padding: 12px 30px;
+    background-color: #86C323;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.nav-button:hover {
+    background-color: #61892F;
+    text-decoration: none;
+}
+
+@media (max-width: 768px) {
+    #current-result-section {
+        margin: 10px;
+        padding: 15px;
+    }
+
+    .param-name, .param-value {
+        padding: 8px;
+        font-size: 0.9em;
+    }
+
+    .nav-button {
+        padding: 10px 20px;
+        font-size: 0.9em;
+    }
+}
